@@ -5,15 +5,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v13.0.20.elf",
-      "url": "https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.20.elf",
+      "filename": "ps5upload_v13.0.21.elf",
+      "url": "https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.21.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.20/ps5upload-13.0.20.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.21/ps5upload-13.0.21.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-02",
-      "version": "v13.0.20",
+      "last_update": "2026-12-03",
+      "version": "v13.0.21",
       "category": "Networking & Servers",
-      "checksum": "17f5f2f439c4590dc16b28c51341f553c98e281dfb4afedbc4fea383b9279b1f",
+      "checksum": "64e56f877a1a3839537892cdcb36ea04055e39bd03f9d351f676f577bdb45294",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
@@ -33,15 +33,15 @@
     {
       "id": "ps5-disk-space-analyzer",
       "name": "Disk Space Analyzer",
-      "filename": "ps5-disk-space-analyzer_v1.5.0.elf",
-      "url": "https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.5.0.elf",
+      "filename": "ps5-disk-space-analyzer_v1.5.1.elf",
+      "url": "https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-disk-space-analyzer_v1.5.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.0/disk-space-analyzer-v1.5.0.elf",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.1/disk-space-analyzer-v1.5.1.elf",
       "description": "Storage usage by folder, game and file; delete, move, export report",
       "last_update": "2026-12-02",
-      "version": "v1.5.0",
+      "version": "v1.5.1",
       "category": "Files & Saves",
-      "checksum": "598f4c36eba6e45340aca3f4e86be3874f40b8c79a2452946ee85b3e476c295b",
+      "checksum": "5a1cd056724e974963e689772d49bc04cb02824e06b4fff22a2a57b073e13100",
       "icon_key": "eb0f05499b78fb1c9713ac09908a7212db02a67aef37fa9de62c2817465720d6"
     },
     {
@@ -534,7 +534,7 @@
       "last_update": "2026-08-04",
       "version": "0.4",
       "category": "Networking & Servers",
-      "checksum": "dcb845f3570771275b22b37534bf924a7f8ae219fb91ef00c6bccab85d1c2420",
+      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     },
     {
