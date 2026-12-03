@@ -10,6 +10,10 @@ CATALOG = Path('payloads.json')
 CATALOG_V2 = Path('payloads_v2.json')
 ICONS = Path('icons.json')
 
+# Label shown by Payload Manager for this source. Distinct from the official
+# mirror's "PS5 Payloads" so both sources are recognisable in the console UI.
+CATALOG_NAME = 'PS5 Payloads (meu)'
+
 def atomic_json(path, value):
     path = Path(path)
     fd, temporary = tempfile.mkstemp(prefix=path.name + '.', dir=path.parent)
@@ -114,7 +118,7 @@ def save_catalog(payloads):
     ensure_ids(payloads)
     atomic_json(CATALOG, [legacy_entry(p) for p in payloads])
     atomic_json(CATALOG_V2, {
-        'name': 'PS5 Payloads',
+        'name': CATALOG_NAME,
         'icons_url': 'icons.json',
         'payloads': [{'id': p['id'], **{k: v for k, v in p.items() if k != 'id'}} for p in payloads],
     })
