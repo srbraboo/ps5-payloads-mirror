@@ -15,7 +15,9 @@ from icon_utils import convert_image_to_data_uri
 
 JSON_FILE = "payloads.json"
 PAYLOADS_DIR = "payloads"
-BASE_URL = "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror"
+# Same fork-aware base as update_payloads.py (overridden by GITHUB_REPOSITORY).
+MIRROR_REPO = os.environ.get("GITHUB_REPOSITORY", "srbraboo/ps5-payloads-mirror")
+BASE_URL = f"https://github.com/{MIRROR_REPO}/releases/download/payloads-mirror"
 
 def get_repo_info(url):
     match = re.search(r"https?://([^/]+)/([^/]+)/([^/]+)", url)
