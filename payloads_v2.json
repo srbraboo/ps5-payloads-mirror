@@ -5,16 +5,16 @@
     {
       "id": "lpz-framegen",
       "name": "LPZ Framegen",
-      "filename": "lpz-framegen_v1.3.3.elf",
-      "url": "https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/lpz-framegen_v1.3.3.elf",
+      "filename": "lpz-framegen_v1.3.4.elf",
+      "url": "https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/lpz-framegen_v1.3.4.elf",
       "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
-      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.4/lpz_framegen.elf",
       "asset_pattern": "^lpz_framegen\\.elf$",
       "description": "30 to 60 FPS frame generation for PPSA38500 on jailbroken base PS5",
-      "last_update": "2026-12-03",
-      "version": "v1.3.3",
+      "last_update": "2026-12-07",
+      "version": "v1.3.4",
       "category": "Games",
-      "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
+      "checksum": "54c70f0a5ffacb02e5ee70db0d74e5b5532d6145d340924e58ab57699865c635",
       "icon_key": "19a7786f8684602b9a8d9e1e75345e3ceca7203653db678ffa1fd5e27bd8e6d7"
     },
     {
