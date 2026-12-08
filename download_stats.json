@@ -1078,5 +1078,9 @@
   "lpz-framegen_v1.3.3.elf": {
     "download_count": 2,
     "deleted_at": "2026-12-07"
+  },
+  "lpz-framegen_v1.3.4.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-08"
   }
 }
