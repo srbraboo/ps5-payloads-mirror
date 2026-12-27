@@ -7,9 +7,9 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
+| **ProsperoMgr** | `v1.2.2` | File manager, PKG installer, media library and autoloader for jailbroken PS5 | `2026-12-27` | [Source](https://github.com/notmaj0r/ProsperoMgr/releases) | [Download](https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/prosperomgr_v1.2.2.elf) |
 | **LPZ Framegen** | `v2.0` | 30 to 60 FPS frame generation for PPSA38500 on jailbroken base PS5 | `2026-12-16` | [Source](https://github.com/Lilpez/LPZ-Framegen/releases) | [Download](https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/lpz-framegen_v2.0.elf) |
 | **ps5-mvfg auto-baseps5** | `v0.8` | Frame generation for base PS5 - auto-launcher that arms mvfg at every game launch (requires Lossless.dll) | `2026-12-02` | [Source](https://github.com/Swordpdf/ps5-mvfg/releases) | [Download](https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-mvfg_v0.8.elf) |
-| **ProsperoMgr** | `v1.2.1` | File manager, PKG installer, media library and autoloader for jailbroken PS5 | `2026-11-15` | [Source](https://github.com/notmaj0r/ProsperoMgr/releases) | [Download](https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/prosperomgr_v1.2.1.elf) |
 <!-- PAYLOADS_END -->
 
 ## Support & Suggestions

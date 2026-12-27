@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "prosperomgr",
+      "name": "ProsperoMgr",
+      "filename": "prosperomgr_v1.2.2.elf",
+      "url": "https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/prosperomgr_v1.2.2.elf",
+      "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
+      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
+      "asset_pattern": "^ProsperoMgr\\.elf$",
+      "description": "File manager, PKG installer, media library and autoloader for jailbroken PS5",
+      "last_update": "2026-12-27",
+      "version": "v1.2.2",
+      "category": "Utilities & Tools",
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
+      "icon_key": "cd5e7d7e5060bdb039975dae43a41c2790eb2681424495052c6348876d71f8f9"
+    },
+    {
       "id": "lpz-framegen",
       "name": "LPZ Framegen",
       "filename": "lpz-framegen_v2.0.elf",
@@ -31,21 +46,6 @@
       "category": "Games",
       "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
       "icon_key": "e4f6d1d88e181125f908130979fec972473ee322ccff7040ab7d97b5f60acfdd"
-    },
-    {
-      "id": "prosperomgr",
-      "name": "ProsperoMgr",
-      "filename": "prosperomgr_v1.2.1.elf",
-      "url": "https://github.com/srbraboo/ps5-payloads-mirror/releases/download/payloads-mirror/prosperomgr_v1.2.1.elf",
-      "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
-      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
-      "asset_pattern": "^ProsperoMgr\\.elf$",
-      "description": "File manager, PKG installer, media library and autoloader for jailbroken PS5",
-      "last_update": "2026-11-15",
-      "version": "v1.2.1",
-      "category": "Utilities & Tools",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
-      "icon_key": "cd5e7d7e5060bdb039975dae43a41c2790eb2681424495052c6348876d71f8f9"
     }
   ]
 }
